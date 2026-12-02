@@ -1,3 +1,3 @@
-# 调研底稿
+# 研究来源
 
-本目录收录 Casey Neistat 公开资料的研究笔记，原始来源见各篇底稿及 [来源索引](../sources/README.md)。
+Casey Neistat 的公开作品、访谈和研究链接见 [案例库](../casebook.md) 与 [方法提炼](../extraction.md)。验证方法、结果和限制见 [验证报告](../../FIDELITY.md)。
