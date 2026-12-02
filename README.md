@@ -10,11 +10,19 @@
 - 从积累的素材中建立清楚的剪辑结构
 - 诊断叙事、节奏、观众预期与结尾
 
-包含 6 个可执行动作、3 个判断模型、8 条启发式、25 张带来源的案例卡、拍摄和剪辑模板，以及六路调研底稿。
+包含 6 个可执行动作、3 个判断模型、8 条启发式、25 张带来源的案例卡、拍摄和剪辑模板。
 
 ## 安装
 
-下载或克隆本仓库，将整个 `casey-neistat-perspective` 文件夹放入兼容 Agent Skills 的个人技能目录。例如在 Codex 中使用 `~/.agents/skills/casey-neistat-perspective/`。
+### Codex 一键安装
+
+```bash
+npx skills add degulai/casey-neistat-perspective -a codex
+```
+
+### 手动安装
+
+[下载完整 Skill ZIP](casey-neistat-perspective.zip)，解压后将整个 `casey-neistat-perspective` 文件夹放入兼容 Agent Skills 的个人技能目录。例如在 Codex 中使用 `~/.agents/skills/casey-neistat-perspective/`。
 
 安装后新建会话，调用 `$casey-neistat-perspective`，或说：
 
@@ -29,7 +37,6 @@
 - [拍摄模板](references/workflow-templates.md) — 拍前、拍中、粗剪和复盘
 - [表达与声音](references/voice.md) — 旁白与现场声
 - [提炼记录](references/extraction.md) — 方法、模型及失效条件
-- [调研底稿](references/research/) — 研究与来源
 - [验证记录](FIDELITY.md) — 任务对照测试、封存题及能力边界
 
 ## 研究与许可
