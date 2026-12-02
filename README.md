@@ -1,8 +1,8 @@
 # Casey Neistat Perspective Skill
 
-                   其他语言 / Other Languages:
+其他语言 / Other Languages:
 
-              **简体中文** | [English](README_EN.md)
+**简体中文** | [English](README_EN.md)
 
 大家好！我是[degulai](https://github.com/degulai)我深度研究并开源分享的 AI Vlog 导演与叙事顾问，基于 Casey Neistat 的公开创作实践，提炼其叙事思维、拍摄手法与剪辑逻辑。适合生活、旅行、创业、人物故事及商业内容创作，支持手机拍摄、短视频和中长视频。
 
